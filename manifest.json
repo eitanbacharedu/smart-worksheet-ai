@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Worksheet AI",
+  "version": "3.1.0",
+  "description": "מנתח שאלות לימוד, מאמת תשובות וממלא שדות לאחר אישור.",
+  "minimum_chrome_version": "102",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://api.groq.com/*"],
+  "optional_host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Smart Worksheet AI" },
+  "content_scripts": [{ "matches": ["https://*/*", "http://*/*"], "js": ["fields.js", "content.js"], "run_at": "document_idle" }]
+}

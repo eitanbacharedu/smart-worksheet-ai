@@ -1,0 +1,13 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
+body{font:14px Arial;width:315px;padding:14px;background:#101827;color:#f4f7fb}h2{margin:0 0 12px}input,button{box-sizing:border-box;width:100%;padding:10px;margin:6px 0;border-radius:8px;border:1px solid #34445c;background:#1c2a3e;color:#fff}button{background:#3978f6;border:0;font-weight:bold;cursor:pointer}#status{color:#9fd8b2;margin:6px 0}small{color:#bac7d8;line-height:1.5}
+</style></head><body><h2>Smart Worksheet AI 3.0</h2>
+<label for="key">Groq API Key</label><input id="key" type="password" dir="ltr" autocomplete="off">
+<label for="model">מודל</label><input id="model" dir="ltr" list="models"><datalist id="models"><option value="qwen/qwen3.8-27b"></option><option value="qwen/qwen3.6-27b"></option></datalist>
+<button id="save">שמור הגדרות</button><button id="remove">מחק מפתח</button>
+<button id="images">אפשר קריאת תמונות (צילום מסך)</button>
+<label><input id="double" type="checkbox" style="width:auto"> בדיקה כפולה לכל השאלות (יקר יותר)</label>
+<button id="always">הצג תמיד באתר הנוכחי</button>
+<button id="show">הצג את הכפתור בדף הנוכחי</button>
+<div id="status" role="status"></div>
+<small>שאלות, טקסט הדף וצילומי מסך נשלחים ל-Groq. המפתח נשמר מקומית בדפדפן ללא הצפנה. סגור מידע אישי שמופיע על המסך.</small>
+<script src="popup.js"></script></body></html>
