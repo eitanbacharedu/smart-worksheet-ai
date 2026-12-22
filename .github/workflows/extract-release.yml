@@ -2,7 +2,7 @@ name: Extract Smart Worksheet AI source
 on:
   push:
     branches:
-      - release/3.1-source-layout
+      - main
     paths:
       - '.github/workflows/extract-release.yml'
       - 'Smart_Worksheet_AI_3.1.zip'
@@ -16,7 +16,7 @@ jobs:
       - name: Check out release branch
         uses: actions/checkout@v4
         with:
-          ref: release/3.1-source-layout
+          ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Extract source files to repository root
         run: |
@@ -61,5 +61,5 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "chore: extract Smart Worksheet AI 3.1 source"
-            git push origin HEAD:release/3.1-source-layout
+            git push origin HEAD:main
           fi
